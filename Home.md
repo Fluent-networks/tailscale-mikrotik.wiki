@@ -6,7 +6,7 @@ Included below are configuration setups for other network configurations:
 
 As per the tailscale guide, site-to-site L3 networking connects two subnets on your Tailscale network with each other. 
 
-Consider the scenario below where we are wanting to connect the two subnet routes 192.168.88.0/24 and 192.168.99.0/24, connected to routers mikrotik-east-1 and mikrotik-west-2 respectively.
+Consider the scenario below where we are wanting to connect the two subnet routes 192.168.88.0/24 and 192.168.99.0/24, connected to routers mikrotik-east-1 and mikrotik-west-1 respectively.
 
 ![Site to Site Network](s2snetwork.png)
 
@@ -84,7 +84,7 @@ In the Tailscale console, check each router is authenticated and enable the subn
 ```
 # <a name="s2sbackup"></a>Site to Site Backup
 
-In this scenario the two subnet routes 192.168.88.0/24 and 192.168.99.0/24 are connected directly between mikrotik-east-1 and mikrotik-west-2 via an Ethernet service (10.0.0.0/30). 
+In this scenario the two subnet routes 192.168.88.0/24 and 192.168.99.0/24 are connected directly between mikrotik-east-1 and mikrotik-west-1 via an Ethernet service (10.0.0.0/30). 
 
 ![Site to Site Backup Network](s2sbackup.png)
 
